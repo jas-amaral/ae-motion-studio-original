@@ -1,0 +1,22 @@
+AE MOTION STUDIO — FIGMA SVG TO PRORES 4444 ALPHA (AFTER EFFECTS)
+=================================================================
+
+REQUISITO UNICO:
+- Ter o Node.js instalado (baixe em https://nodejs.org — versao LTS).
+- O Anime.js v4 controla a timeline, a prévia, os efeitos por camada e a exportação.
+- A aba Efeitos inclui easing, mola, stagger, SVG (trim/morph) e presets de texto do Anime.js.
+- A aba Texto usa splitText para animar linhas, palavras e caracteres, além de scrambleText.
+
+COMO INICIAR (1 CLIQUE):
+- Windows: De dois cliques em "iniciar-windows.bat".
+- Mac: De dois cliques em "iniciar-mac.command" (se o Mac bloquear, clique com botao direito -> Abrir).
+  * Na primeira vez ele instala as dependencias e o Chromium automaticamente.
+  * Depois abre direto no navegador em http://localhost:3000.
+
+COMO USAR COM O FIGMA + AFTER EFFECTS:
+1. No Figma, selecione o frame da arte -> Export -> SVG.
+2. Clique nos tres pontinhos (...) ao lado de SVG e marque "Include 'id' attribute".
+3. Suba o arquivo .svg no AE Motion Studio.
+4. Clique na camada que deseja animar, escolha o efeito e ajuste os controles.
+5. Mantenha "Isolar so o elemento selecionado (Alpha)" marcado e clique em Exportar .MOV.
+6. Arraste o .mov (ProRes 4444 com Alpha) para o After Effects: ele ja entra na posicao exata!
